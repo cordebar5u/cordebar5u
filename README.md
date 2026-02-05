@@ -1,4 +1,17 @@
-## Hi there 👋
+# 🚨 Account Moved
+
+Hello 👋  
+
+This GitHub account is no longer maintained.
+
+👉 My new GitHub profile is here:  
+https://github.com/BenjaminCordebar
+
+Please follow and star projects on my main account instead ;).
+
+Thank you!
+— Benjamin Cordebar 
+
 
 <!--
 **cordebar5u/cordebar5u** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
